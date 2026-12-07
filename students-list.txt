@@ -1,5 +1,5 @@
-# ICT Lab GitHub Desktop – Student List
+# ICT Lab GitHub Desktop - Student List
 
 
- Name: Sawera Ashraf
-Roll No: 261401009
+ Name: Muhammad Hasan Raza
+Roll No: 261401020
